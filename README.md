@@ -44,7 +44,7 @@ HTML / CSS / JavaScript のみで作られた 1 ページ構成の静的サイ�
 
 1. このリポジトリをダウンロード（またはクローン）します。
    ```
-   git clone <リポジトリのURL>
+   git clone https://github.com/peesuke1/company-site.git
    ```
 2. エクスプローラー（Mac の場合は Finder）でフォルダを開きます。
 3. `index.html` をダブルクリックします。
