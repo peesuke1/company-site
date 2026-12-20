@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>山田電子工業株式会社｜基板実装・EMSのプロフェッショナル</title>
+<meta name="description" content="山田電子工業は、試作1枚から量産まで対応するプリント基板実装（SMT・DIP）の専門メーカーです。">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ===== Header ===== -->
+<header>
+  <div class="container nav">
+    <a href="#top" class="logo">
+      <div class="logo-mark">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2">
+          <rect x="6" y="6" width="12" height="12" rx="1"/>
+          <path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/>
+        </svg>
+      </div>
+      <div>山田電子工業<small>YAMADA DENSHI KOGYO</small></div>
+    </a>
+    <button class="menu-btn" aria-label="メニュー" id="menuBtn">☰</button>
+    <nav>
+      <ul id="navList">
+        <li><a href="#service">事業内容</a></li>
+        <li><a href="#strength">私たちの強み</a></li>
+        <li><a href="#equipment">設備紹介</a></li>
+        <li><a href="#flow">ご依頼の流れ</a></li>
+        <li><a href="#company">会社概要</a></li>
+        <li><a href="#contact" class="nav-cta">お見積り・ご相談</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<!-- ===== Hero ===== -->
+<section class="hero" id="top">
+  <svg class="hero-bg" width="100%" height="100%" preserveAspectRatio="none">
+    <defs>
+      <pattern id="circuit" width="120" height="120" patternUnits="userSpaceOnUse">
+        <path d="M0 30h40l20 20h60M30 0v40l20 20v60M80 0v20l20 20h20M0 90h20l20-20h30" stroke="#6ee7a8" stroke-width="1.5" fill="none"/>
+        <circle cx="40" cy="30" r="3" fill="#6ee7a8"/><circle cx="50" cy="60" r="3" fill="#6ee7a8"/>
+        <circle cx="100" cy="40" r="3" fill="#6ee7a8"/><circle cx="70" cy="70" r="3" fill="#6ee7a8"/>
+      </pattern>
+    </defs>
+    <rect width="100%" height="100%" fill="url(#circuit)"/>
+  </svg>
+  <div class="container hero-inner">
+    <div>
+      <span class="hero-tag">PCB ASSEMBLY / EMS</span>
+      <h1>試作1枚から量産まで。<br><span>確かな実装技術</span>で<br>ものづくりを支えます。</h1>
+      <p>山田電子工業は、創業以来50年以上にわたりプリント基板実装に携わってきた専門メーカーです。0402チップから大型BGAまで、高品質・短納期で皆さまの製品開発をサポートします。</p>
+      <div class="btns">
+        <a href="#contact" class="btn btn-primary">無料でお見積り</a>
+        <a href="#service" class="btn btn-outline">事業内容を見る</a>
+      </div>
+    </div>
+    <!-- PCB illustration -->
+    <svg class="board-illust" viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="プリント基板のイラスト">
+      <rect x="10" y="10" width="380" height="280" rx="14" fill="#1f7a46"/>
+      <rect x="10" y="10" width="380" height="280" rx="14" fill="none" stroke="#2fbf6c" stroke-width="3"/>
+      <g stroke="#d9a35b" stroke-width="3" fill="none" stroke-linecap="round">
+        <path d="M60 60h60l20 20v40"/><path d="M60 240h80l20-20h40"/>
+        <path d="M260 60v40l20 20h60"/><path d="M340 240h-60l-20-20v-30"/>
+        <path d="M200 110V70h40"/><path d="M150 180h-90"/><path d="M250 150h90"/>
+      </g>
+      <g fill="#d9a35b">
+        <circle cx="60" cy="60" r="7"/><circle cx="60" cy="240" r="7"/><circle cx="340" cy="120" r="7"/>
+        <circle cx="340" cy="240" r="7"/><circle cx="240" cy="70" r="7"/><circle cx="60" cy="180" r="7"/><circle cx="340" cy="150" r="7"/>
+      </g>
+      <!-- IC -->
+      <rect x="150" y="115" width="100" height="80" rx="4" fill="#1b1b1f"/>
+      <g fill="#c0c4cc">
+        <rect x="160" y="105" width="6" height="10"/><rect x="175" y="105" width="6" height="10"/><rect x="190" y="105" width="6" height="10"/><rect x="205" y="105" width="6" height="10"/><rect x="220" y="105" width="6" height="10"/><rect x="235" y="105" width="6" height="10"/>
+        <rect x="160" y="195" width="6" height="10"/><rect x="175" y="195" width="6" height="10"/><rect x="190" y="195" width="6" height="10"/><rect x="205" y="195" width="6" height="10"/><rect x="220" y="195" width="6" height="10"/><rect x="235" y="195" width="6" height="10"/>
+      </g>
+      <circle cx="162" cy="127" r="4" fill="#3a3a40"/>
+      <text x="200" y="160" text-anchor="middle" fill="#9aa0aa" font-size="13" font-family="monospace">YDK-2026</text>
+      <!-- chips -->
+      <g fill="#2b2b30"><rect x="90" y="90" width="22" height="12" rx="2"/><rect x="290" y="80" width="22" height="12" rx="2"/><rect x="100" y="205" width="12" height="22" rx="2"/><rect x="290" y="190" width="22" height="12" rx="2"/></g>
+      <g fill="#c0c4cc"><rect x="86" y="90" width="5" height="12"/><rect x="111" y="90" width="5" height="12"/><rect x="286" y="80" width="5" height="12"/><rect x="311" y="80" width="5" height="12"/><rect x="286" y="190" width="5" height="12"/><rect x="311" y="190" width="5" height="12"/></g>
+      <!-- capacitor -->
+      <circle cx="320" cy="270" r="0"/>
+      <ellipse cx="90" cy="150" rx="14" ry="14" fill="#2f5fa8"/><ellipse cx="90" cy="150" rx="10" ry="10" fill="#3d76cc"/>
+      <!-- LED -->
+      <circle cx="350" cy="50" r="8" fill="#6ee7a8"><animate attributeName="opacity" values="1;.3;1" dur="1.6s" repeatCount="indefinite"/></circle>
+    </svg>
+  </div>
+</section>
+
+<!-- ===== Stats ===== -->
+<div class="stats">
+  <div class="container">
+    <div class="stats-grid reveal">
+      <div class="stat"><strong data-count="1972" data-raw>0</strong><span>創業年</span></div>
+      <div class="stat"><strong><span data-count="1200">0</span><small>社</small></strong><span>累計取引社数</span></div>
+      <div class="stat"><strong><span data-count="99.98">0</span><small>%</small></strong><span>実装良品率（2025年度）</span></div>
+      <div class="stat"><strong><span data-count="3">0</span><small>日〜</small></strong><span>試作最短納期</span></div>
+    </div>
+  </div>
+</div>
+
+<!-- ===== Service ===== -->
+<section id="service">
+  <div class="container">
+    <div class="sec-head reveal">
+      <div class="en">SERVICE</div>
+      <h2>事業内容</h2>
+      <p>基板実装を中心に、部品調達から検査・組立までワンストップで対応します。</p>
+    </div>
+    <div class="cards">
+      <div class="card reveal">
+        <div class="card-icon">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#1f9d55" stroke-width="2"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M9 1v3M15 1v3M9 20v3M15 20v3M20 9h3M20 14h3M1 9h3M1 14h3"/></svg>
+        </div>
+        <h3>表面実装（SMT）</h3>
+        <p>高速マウンターによる高精度な表面実装。微小部品から大型部品まで幅広く対応します。</p>
+        <ul><li>0402（mm）チップ対応</li><li>BGA・CSP・QFN実装</li><li>両面実装・鉛フリー対応</li></ul>
+      </div>
+      <div class="card reveal">
+        <div class="card-icon">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#1f9d55" stroke-width="2"><path d="M12 2v8M8 6h8"/><rect x="6" y="10" width="12" height="6" rx="1"/><path d="M8 16v6M16 16v6"/></svg>
+        </div>
+        <h3>挿入実装（DIP）</h3>
+        <p>フローはんだ槽と熟練技術者の手はんだで、リード部品の実装も確実に仕上げます。</p>
+        <ul><li>噴流式フローはんだ</li><li>選択はんだ（ポイントフロー）</li><li>IPC認定技術者による手はんだ</li></ul>
+      </div>
+      <div class="card reveal">
+        <div class="card-icon">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#1f9d55" stroke-width="2"><path d="M3 7l9-4 9 4-9 4-9-4z"/><path d="M3 7v10l9 4 9-4V7"/><path d="M12 11v10"/></svg>
+        </div>
+        <h3>EMS・一貫生産</h3>
+        <p>部品調達、実装、検査、筐体組立、梱包まで。製品の完成までまるごとお任せください。</p>
+        <ul><li>部品調達・代替品提案</li><li>機能検査・エージング</li><li>ユニット・製品組立</li></ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Strength ===== -->
+<section id="strength" class="bg-gray">
+  <div class="container">
+    <div class="sec-head reveal">
+      <div class="en">STRENGTH</div>
+      <h2>山田電子工業が選ばれる理由</h2>
+    </div>
+    <div class="strengths">
+      <div class="strength reveal">
+        <div class="num">01</div>
+        <div>
+          <h3>試作1枚から、量産10万枚まで</h3>
+          <p>開発段階の少量試作から本格量産まで、同一ラインで品質を落とさず移行できます。試作時のノウハウを量産に引き継ぐため、立ち上げがスムーズです。</p>
+        </div>
+      </div>
+      <div class="strength reveal">
+        <div class="num">02</div>
+        <div>
+          <h3>最短3日の特急試作</h3>
+          <p>専用の試作ラインを常設。データ受領から最短3営業日で実装済み基板をお届けします。開発スケジュールが厳しい案件もご相談ください。</p>
+        </div>
+      </div>
+      <div class="strength reveal">
+        <div class="num">03</div>
+        <div>
+          <h3>3段階の徹底した品質管理</h3>
+          <p>印刷後の3D-SPI、リフロー後のAOI、BGAのX線検査による三重のチェック体制。ISO 9001 / ISO 14001 認証取得済みで、トレーサビリティも万全です。</p>
+        </div>
+      </div>
+      <div class="strength reveal">
+        <div class="num">04</div>
+        <div>
+          <h3>設計段階からのDFM提案</h3>
+          <p>実装現場を知り尽くしたエンジニアが、製造性・コストを考慮した設計改善をご提案。量産時の不良率低減とコストダウンに貢献します。</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Equipment ===== -->
+<section id="equipment">
+  <div class="container">
+    <div class="sec-head reveal">
+      <div class="en">EQUIPMENT</div>
+      <h2>主要設備</h2>
+      <p>最新鋭の設備で、高密度・高品質な実装を実現します。</p>
+    </div>
+    <div class="table-wrap reveal">
+      <table>
+        <thead><tr><th>設備名</th><th>用途・仕様</th><th>台数</th></tr></thead>
+        <tbody>
+          <tr><td>高速モジュラーマウンター</td><td>チップ部品 最大 90,000 CPH</td><td>6台</td></tr>
+          <tr><td>多機能マウンター</td><td>異形部品・大型IC対応</td><td>3台</td></tr>
+          <tr><td>窒素リフロー炉（10ゾーン）</td><td>鉛フリー / 共晶 対応</td><td>4台</td></tr>
+          <tr><td>3D はんだ印刷検査機（SPI）</td><td>はんだ体積・高さを全数検査</td><td>4台</td></tr>
+          <tr><td>3D 外観検査機（AOI）</td><td>部品ズレ・ブリッジ・未はんだ検出</td><td>5台</td></tr>
+          <tr><td>X線検査装置（CT対応）</td><td>BGA・QFN の接合部検査</td><td>2台</td></tr>
+          <tr><td>噴流式フローはんだ装置</td><td>挿入部品の一括はんだ付け</td><td>2台</td></tr>
+          <tr><td>選択はんだ装置</td><td>混載基板のポイントはんだ付け</td><td>2台</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="spec-grid reveal">
+      <div class="spec"><span>最小部品サイズ</span><strong>0402 (mm)</strong></div>
+      <div class="spec"><span>最大基板サイズ</span><strong>510×460 mm</strong></div>
+      <div class="spec"><span>BGA最小ピッチ</span><strong>0.3 mm</strong></div>
+      <div class="spec"><span>月産能力</span><strong>8,000万点</strong></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Flow ===== -->
+<section id="flow" class="bg-gray">
+  <div class="container">
+    <div class="sec-head reveal">
+      <div class="en">FLOW</div>
+      <h2>ご依頼の流れ</h2>
+    </div>
+    <div class="flow reveal">
+      <div class="step"><div class="step-circle">📩</div><h3>お問い合わせ</h3><p>フォーム・お電話で<br>お気軽にご相談ください</p></div>
+      <div class="step"><div class="step-circle">📐</div><h3>データ確認</h3><p>ガーバー・BOM・<br>実装図をご支給</p></div>
+      <div class="step"><div class="step-circle">💴</div><h3>お見積り</h3><p>最短当日中に<br>お見積りをご提示</p></div>
+      <div class="step"><div class="step-circle">⚙️</div><h3>実装・検査</h3><p>SPI・AOI・X線で<br>徹底検査</p></div>
+      <div class="step"><div class="step-circle">🚚</div><h3>納品</h3><p>検査成績書を添えて<br>お届けします</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Company ===== -->
+<section id="company">
+  <div class="container">
+    <div class="sec-head reveal">
+      <div class="en">COMPANY</div>
+      <h2>会社概要</h2>
+    </div>
+    <div class="company">
+      <dl class="reveal">
+        <dt>会社名</dt><dd>山田電子工業株式会社</dd>
+        <dt>設立</dt><dd>1972年4月</dd>
+        <dt>代表者</dt><dd>代表取締役社長　山田 一郎</dd>
+        <dt>資本金</dt><dd>8,000万円</dd>
+        <dt>従業員数</dt><dd>185名（2026年4月現在）</dd>
+        <dt>所在地</dt><dd>〒000-0000<br>○○県○○市工業団地 1-2-3</dd>
+        <dt>事業内容</dt><dd>プリント基板実装（SMT・DIP）、電子機器の受託製造（EMS）</dd>
+        <dt>認証</dt><dd>ISO 9001 / ISO 14001</dd>
+      </dl>
+      <div class="message reveal">
+        <h3>代表メッセージ</h3>
+        <p>1972年、父が小さな町工場で始めた手はんだの仕事が、山田電子工業の原点です。</p>
+        <p>それから半世紀。設備は大きく進化しましたが、「お客様の製品を自分たちの製品だと思って一枚一枚丁寧に仕上げる」という姿勢は、創業当時から何ひとつ変わっていません。</p>
+        <p>これからも、日本のものづくりを足元から支える存在であり続けるために、技術の研鑽と品質の追求に挑み続けてまいります。</p>
+        <p class="sign">代表取締役社長　山田 一郎</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== News ===== -->
+<section id="news" class="bg-gray">
+  <div class="container">
+    <div class="sec-head reveal">
+      <div class="en">NEWS</div>
+      <h2>お知らせ</h2>
+    </div>
+    <ul class="news reveal">
+      <li><time datetime="2026-12-15">2026.12.15</time><span class="badge">お知らせ</span><a href="#">年末年始休業のお知らせ（12/28〜1/5）</a></li>
+      <li><time datetime="2026-11-02">2026.11.02</time><span class="badge green">設備</span><a href="#">第2工場に高速モジュラーマウンターを2台増設しました</a></li>
+      <li><time datetime="2026-09-20">2026.09.20</time><span class="badge copper">展示会</span><a href="#">「エレクトロニクス実装展 2026」に出展しました</a></li>
+      <li><time datetime="2026-06-01">2026.06.01</time><span class="badge">お知らせ</span><a href="#">ISO 14001 の更新審査を完了しました</a></li>
+    </ul>
+  </div>
+</section>
+
+<!-- ===== Contact ===== -->
+<section id="contact" class="contact">
+  <div class="container">
+    <div class="sec-head reveal">
+      <div class="en">CONTACT</div>
+      <h2>お見積り・ご相談</h2>
+      <p>図面がまだ固まっていない段階でもお気軽にご相談ください。</p>
+    </div>
+    <div class="contact-grid">
+      <div class="tel-box reveal">
+        <p>お電話でのお問い合わせ</p>
+        <div class="tel">000-000-0000</div>
+        <p>受付時間：平日 8:30〜17:30</p>
+        <hr style="border:0;border-top:1px solid rgba(255,255,255,.2);margin:24px 0;">
+        <p>FAX：000-000-0001<br>メール：info@example.com</p>
+      </div>
+      <form class="reveal" id="contactForm" novalidate>
+        <div class="row">
+          <div><label for="company">会社名<span class="req">必須</span></label><input id="company" required></div>
+          <div><label for="name">お名前<span class="req">必須</span></label><input id="name" required></div>
+        </div>
+        <div class="row">
+          <div><label for="email">メールアドレス<span class="req">必須</span></label><input id="email" type="email" required></div>
+          <div><label for="tel">電話番号</label><input id="tel" type="tel"></div>
+        </div>
+        <div>
+          <label for="type">ご依頼内容</label>
+          <select id="type">
+            <option>試作実装のお見積り</option>
+            <option>量産実装のお見積り</option>
+            <option>EMS（一貫生産）のご相談</option>
+            <option>その他のお問い合わせ</option>
+          </select>
+        </div>
+        <div><label for="msg">お問い合わせ内容<span class="req">必須</span></label><textarea id="msg" required placeholder="基板サイズ、数量、希望納期などをご記入ください"></textarea></div>
+        <button type="submit" class="btn btn-primary">送信する</button>
+        <div class="form-msg" id="formMsg"></div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ===== Footer ===== -->
+<footer>
+  <div class="container foot">
+    <div class="logo">山田電子工業株式会社</div>
+    <small>※本サイトは架空の企業のサンプルです。&nbsp;&nbsp;© 2026 Yamada Denshi Kogyo Co., Ltd.</small>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
